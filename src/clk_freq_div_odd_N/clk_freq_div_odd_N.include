@@ -1,0 +1,2 @@
+./clk_freq_div_odd_N.sv
+./tb_clk_freq_div_odd_N.sv

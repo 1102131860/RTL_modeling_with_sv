@@ -1,0 +1,6 @@
+./include.svh
+./async_fifo_pkg.sv
+./async_fifo.sv
+./test_if.sv
+./test.sv
+./top.sv
